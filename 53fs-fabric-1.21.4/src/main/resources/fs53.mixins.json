@@ -1,0 +1,2 @@
+{"required":true,"package":"dev.fs53.mixin","compatibilityLevel":"JAVA_21",
+"client":["GameRendererMixin","GameRendererAccessor","ClientAccessor"],"injectors":{"defaultRequire":1}}
